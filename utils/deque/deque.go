@@ -146,7 +146,7 @@ func (d *Deque) PopBack() (interface{}, bool) {
 // the queue.
 func (d *Deque) PopFront() (interface{}, bool) {
 	if d.len < 1 {
-		return nil, false
+		return nil, true
 	}
 
 	elem := d.blocks.Front()

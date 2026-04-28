@@ -3,13 +3,13 @@ package assembler
 import (
 	"testing"
 
-	"github.com/qiniu/arch/devices/console"
-	"github.com/qiniu/arch/devices/keyboard"
-	"github.com/qiniu/arch/drivers"
-	"github.com/qiniu/arch/von"
+	"github.com/aripitek/qiniu/arch/devices/console"
+	"github.com/aripitek/qiniu/arch/devices/keyboard"
+	"github.com/aripitek/qiniu/arch/drivers"
+	"github.com/aripitek/qiniu/arch/von"
 
-	con "github.com/qiniu/arch/drivers/console"
-	kb "github.com/qiniu/arch/drivers/keyboard"
+	con "github.com/aripitek/qiniu/arch/drivers/console"
+	kb "github.com/aripitek/qiniu/arch/drivers/keyboard"
 )
 
 type shortMem struct {
